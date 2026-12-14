@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre mí · AJ Ortiz Fotografía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza con fondo negro y fotos a pantalla completa: paisaje, aves, macro, nocturna y viajes. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="Antonio J. Ortiz, biólogo y fotógrafo de naturaleza en Málaga.">
+<meta property="og:title" content="Sobre mí · AJ Ortiz Fotografía">
+<meta property="og:description" content="Antonio J. Ortiz, biólogo y fotógrafo de naturaleza en Málaga.">
+<meta property="og:image" content="fauna-favorita-cernicalovulgar-1280.webp">
+<meta name="theme-color" content="#0b0c0b">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cab">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="libros.html">Libros</a><a href="sobre-mi.html" aria-current="page">Sobre mí</a></nav>
+</header>
+
+<main class="pagina">
+<section class="sobre">
+  <div class="sobre-img aparece"><img src="fauna-favorita-cernicalovulgar-1280.webp" srcset="fauna-favorita-cernicalovulgar-1280.webp 1280w, fauna-favorita-cernicalovulgar-2560.webp 2560w" sizes="(min-width:900px) 45vw, 100vw" alt="Cernícalo vulgar" loading="lazy"></div>
+  <div class="sobre-txt aparece">
+    <h1>Sobre mí</h1>
+    <p>Soy Antonio J. Ortiz, biólogo y fotógrafo de naturaleza. Nací en Priego de Córdoba y vivo en Málaga. Llevo más de veinte años recorriendo Andalucía con la cámara: el lapiaz del Torcal al amanecer, las orquídeas silvestres de primavera, las aves de nuestras sierras y humedales y el cielo nocturno sobre la costa.</p>
+    <p>Mi formación de biólogo marca la manera en que trabajo. Primero entender la especie y su momento, después buscar la luz y por último la foto. Ninguna imagen justifica molestar a un animal ni dañar su hábitat, y por eso nunca publico la ubicación exacta de especies sensibles.</p>
+    <p>Formo parte de la junta directiva de AFONAMA y soy socio de AfoPriego. Imparto talleres de fotografía macro de naturaleza y he escrito la serie de libros <a href="libros.html"><i>Fotografía macro de naturaleza</i></a>.</p>
+    <p class="botones"><a class="boton" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram</a></p>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+</body></html>
