@@ -132,7 +132,7 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 /* Móvil */
 @media (max-width:900px){
   .series{grid-template-columns:repeat(2,1fr)}
-  .series .serie:first-child{grid-column:1/-1;aspect-ratio:4/3}
+  .series .serie:last-child{grid-column:1/-1;aspect-ratio:4/5}
   .banda-libros,.libro,.sobre{grid-template-columns:1fr}
   .libro:nth-child(even) .libro-img{order:0}
   .rejilla-series{grid-template-columns:1fr}
