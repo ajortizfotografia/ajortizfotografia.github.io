@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viajes · AJ Ortiz Fotografía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza con fondo negro y fotos a pantalla completa: paisaje, aves, macro, nocturna y viajes. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="La misma mirada lejos de casa: la costa cantábrica, Roma y sus escaleras.">
+<meta property="og:title" content="Viajes · AJ Ortiz Fotografía">
+<meta property="og:description" content="La misma mirada lejos de casa: la costa cantábrica, Roma y sus escaleras.">
+<meta property="og:image" content="urros-liencres-1280.webp">
+<meta name="theme-color" content="#0b0c0b">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cab">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html" aria-current="page">Portfolio</a><a href="libros.html">Libros</a><a href="sobre-mi.html">Sobre mí</a></nav>
+</header>
+
+<main class="pagina">
+<header class="titulo-pag"><p class="antetitulo"><a href="portfolio.html">Portfolio</a></p><h1>Viajes</h1><p>La misma mirada lejos de casa: la costa cantábrica, Roma y sus escaleras.</p></header>
+<section class="galeria"><figure class="foto h aparece" data-n="urros-liencres"><img src="urros-liencres-1280.webp" srcset="urros-liencres-1280.webp 1280w, urros-liencres-2560.webp 2560w" sizes="(min-width:1400px) 1400px, 100vw" width="1280" height="720" alt="Los Urros, Costa Quebrada, Cantabria" fetchpriority="high"><figcaption>Los Urros · Costa Quebrada, Cantabria</figcaption></figure><figure class="foto h aparece" data-n="urros-arnia"><img src="urros-arnia-1280.webp" srcset="urros-arnia-1280.webp 1280w, urros-arnia-2560.webp 2560w" sizes="(min-width:1400px) 1400px, 100vw" width="1280" height="853" alt="Los Urros, Costa Quebrada, Cantabria" loading="lazy" decoding="async"><figcaption>Los Urros · Costa Quebrada, Cantabria</figcaption></figure><figure class="foto c aparece" data-n="la-franca"><img src="la-franca-1280.webp" srcset="la-franca-1280.webp 1280w, la-franca-2560.webp 2560w" sizes="(min-width:1400px) 1400px, 100vw" width="1280" height="1280" alt="La Franca, Asturias" loading="lazy" decoding="async"><figcaption>La Franca · Asturias</figcaption></figure><figure class="foto h aparece" data-n="roma-tiber"><img src="roma-tiber-1280.webp" srcset="roma-tiber-1280.webp 1280w, roma-tiber-2560.webp 2560w" sizes="(min-width:1400px) 1400px, 100vw" width="1280" height="786" alt="San Pedro desde el Tíber, Roma" loading="lazy" decoding="async"><figcaption>San Pedro desde el Tíber · Roma</figcaption></figure><figure class="foto c aparece" data-n="bramante-cenital"><img src="bramante-cenital-1280.webp" srcset="bramante-cenital-1280.webp 1280w, bramante-cenital-2560.webp 2560w" sizes="(min-width:1400px) 1400px, 100vw" width="1280" height="1275" alt="Escalera de Bramante, Museos Vaticanos" loading="lazy" decoding="async"><figcaption>Escalera de Bramante · Museos Vaticanos</figcaption></figure><figure class="foto h aparece" data-n="bramante"><img src="bramante-1280.webp" srcset="bramante-1280.webp 1280w, bramante-2560.webp 2560w" sizes="(min-width:1400px) 1400px, 100vw" width="1200" height="800" alt="Escalera de Bramante, Museos Vaticanos" loading="lazy" decoding="async"><figcaption>Escalera de Bramante · Museos Vaticanos</figcaption></figure></section>
+<nav class="siguiente"><a href="paisaje.html"><small>Siguiente serie</small>Paisaje</a></nav>
+</main>
+<div class="visor" role="dialog" aria-modal="true" aria-label="Foto a pantalla completa"><img alt=""><p></p><button aria-label="Cerrar">×</button></div>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+<script>
+const v=document.querySelector('.visor'),vi=v.querySelector('img'),vp=v.querySelector('p'),fs=[...document.querySelectorAll('.galeria figure')];let k=0;
+function abrir(j){k=(j+fs.length)%fs.length;const f=fs[k];vi.src=''+f.dataset.n+'-2560.webp';vi.alt=f.querySelector('img').alt;vp.innerHTML=f.querySelector('figcaption').innerHTML;v.classList.add('abierto');document.body.style.overflow='hidden'}
+function cerrar(){v.classList.remove('abierto');document.body.style.overflow=''}
+fs.forEach((f,j)=>f.addEventListener('click',()=>abrir(j)));
+v.addEventListener('click',e=>{if(e.target!==vi)cerrar()});
+addEventListener('keydown',e=>{if(!v.classList.contains('abierto'))return;if(e.key==='Escape')cerrar();if(e.key==='ArrowRight')abrir(k+1);if(e.key==='ArrowLeft')abrir(k-1)});
+</script>
+</body></html>

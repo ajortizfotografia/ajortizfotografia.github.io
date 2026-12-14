@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · AJ Ortiz Fotografía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza con fondo negro y fotos a pantalla completa: paisaje, aves, macro, nocturna y viajes. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="Series de fotografía de naturaleza: paisaje, aves, macro, nocturna y viajes.">
+<meta property="og:title" content="Portfolio · AJ Ortiz Fotografía">
+<meta property="og:description" content="Series de fotografía de naturaleza: paisaje, aves, macro, nocturna y viajes.">
+<meta property="og:image" content="puerto-boyar-1280.webp">
+<meta name="theme-color" content="#0b0c0b">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cab">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html" aria-current="page">Portfolio</a><a href="libros.html">Libros</a><a href="sobre-mi.html">Sobre mí</a></nav>
+</header>
+
+<main class="pagina">
+<header class="titulo-pag"><h1>Portfolio</h1></header>
+<section class="rejilla-series"><a class="serie grande aparece" href="paisaje.html"><img src="puerto-boyar-1280.webp" srcset="puerto-boyar-1280.webp 1280w, puerto-boyar-2560.webp 2560w" sizes="(min-width:900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span>Paisaje<small>15 fotografías</small></span></a><a class="serie grande aparece" href="aves.html"><img src="fauna-favorita-abejarucoenrama-1280.webp" srcset="fauna-favorita-abejarucoenrama-1280.webp 1280w, fauna-favorita-abejarucoenrama-2560.webp 2560w" sizes="(min-width:900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span>Aves<small>19 fotografías</small></span></a><a class="serie grande aparece" href="macro.html"><img src="calopteryx-cazorla-dorada-1280.webp" srcset="calopteryx-cazorla-dorada-1280.webp 1280w, calopteryx-cazorla-dorada-2560.webp 2560w" sizes="(min-width:900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span>Macro<small>22 fotografías</small></span></a><a class="serie grande aparece" href="nocturna.html"><img src="luna-guadalmar-1280.webp" srcset="luna-guadalmar-1280.webp 1280w, luna-guadalmar-2560.webp 2560w" sizes="(min-width:900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span>Nocturna<small>4 fotografías</small></span></a><a class="serie grande aparece" href="viajes.html"><img src="urros-liencres-1280.webp" srcset="urros-liencres-1280.webp 1280w, urros-liencres-2560.webp 2560w" sizes="(min-width:900px) 50vw, 100vw" alt="" loading="lazy" decoding="async"><span>Viajes<small>6 fotografías</small></span></a></section>
+</main>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+</body></html>

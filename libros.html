@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libros · Fotografía macro de naturaleza · AJ Ortiz Fotografía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza con fondo negro y fotos a pantalla completa: paisaje, aves, macro, nocturna y viajes. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="Serie de libros «Fotografía macro de naturaleza» de Antonio J. Ortiz, en ebook Kindle y tapa blanda.">
+<meta property="og:title" content="Libros · Fotografía macro de naturaleza · AJ Ortiz Fotografía">
+<meta property="og:description" content="Serie de libros «Fotografía macro de naturaleza» de Antonio J. Ortiz, en ebook Kindle y tapa blanda.">
+<meta property="og:image" content="micena-pina2026-1280.webp">
+<meta name="theme-color" content="#0b0c0b">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="cab">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="libros.html" aria-current="page">Libros</a><a href="sobre-mi.html">Sobre mí</a></nav>
+</header>
+
+<main class="pagina">
+<header class="titulo-pag"><p class="antetitulo">Serie en tres volúmenes</p><h1>Fotografía macro de naturaleza</h1>
+<p>Lo que he aprendido en veinte años fotografiando insectos, arañas, orquídeas y hongos en el campo, ordenado para que avances con método: del equipo a la luz, y de la composición al revelado. En ebook Kindle y tapa blanda.</p></header>
+<section class="libros"><article class="libro aparece">
+  <div class="libro-img"><img src="micena-pina2026-1280.webp" alt="" loading="lazy" decoding="async"><div class="libro-tapa"><span>Volumen 1</span><em>Fundamentos y equipo</em></div></div>
+  <div class="libro-txt"><p class="antetitulo">Volumen 1</p><h2>Fundamentos y equipo</h2>
+  <p class="botones"><a class="boton" href="https://www.amazon.es/dp/B0HSXS8NCR" rel="noopener" target="_blank">Tapa blanda en Amazon</a><a class="enlace" href="https://www.amazon.es/dp/B0HSSC2HGS" rel="noopener" target="_blank">Ebook Kindle</a></p></div>
+</article><article class="libro aparece">
+  <div class="libro-img"><img src="zerynthia-rumina-2016-4-1280.webp" alt="" loading="lazy" decoding="async"><div class="libro-tapa"><span>Volumen 2</span><em>Luz y técnica de campo</em></div></div>
+  <div class="libro-txt"><p class="antetitulo">Volumen 2</p><h2>Luz y técnica de campo</h2>
+  <p class="botones"><a class="boton" href="https://www.amazon.es/dp/B0HSXQXPTZ" rel="noopener" target="_blank">Tapa blanda en Amazon</a><a class="enlace" href="https://www.amazon.es/dp/B0HSSMYWTL" rel="noopener" target="_blank">Ebook Kindle</a></p></div>
+</article><article class="libro aparece">
+  <div class="libro-img"><img src="ophrys-specullum2024-1280.webp" alt="" loading="lazy" decoding="async"><div class="libro-tapa"><span>Volumen 3</span><em>Composición, exposición y revelado</em></div></div>
+  <div class="libro-txt"><p class="antetitulo">Volumen 3</p><h2>Composición, exposición y revelado</h2>
+  <p class="botones"><a class="boton" href="https://www.amazon.es/dp/B0HTDM31PP" rel="noopener" target="_blank">Tapa blanda en Amazon</a><a class="enlace" href="https://www.amazon.es/dp/B0H6QVV4MM" rel="noopener" target="_blank">Ebook Kindle</a></p></div>
+</article></section>
+<p class="nota">En Amazon puedes leer las primeras páginas de cada volumen antes de comprarlo.</p>
+</main>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+</body></html>

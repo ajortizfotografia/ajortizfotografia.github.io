@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJ Ortiz Fotografía · Naturaleza de Andalucía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza con fondo negro y fotos a pantalla completa: paisaje, aves, macro, nocturna y viajes. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="Fotografía de naturaleza de Antonio J. Ortiz, biólogo y fotógrafo en Málaga: paisaje, aves, macro y nocturna de Andalucía.">
+<meta property="og:title" content="AJ Ortiz Fotografía · Naturaleza de Andalucía">
+<meta property="og:description" content="Fotografía de naturaleza de Antonio J. Ortiz, biólogo y fotógrafo en Málaga: paisaje, aves, macro y nocturna de Andalucía.">
+<meta property="og:image" content="puerto-boyar-1280.webp">
+<meta name="theme-color" content="#0b0c0b">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="inicio">
+<header class="cab en-foto">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="libros.html">Libros</a><a href="sobre-mi.html">Sobre mí</a></nav>
+</header>
+
+<main>
+<section class="hero" aria-label="Fotografías destacadas">
+  <div class="hero-capa activa" style="background-image:url(puerto-boyar-2560.webp);background-position:50% 50%"></div>
+  <div class="hero-capa"></div>
+  <div class="hero-texto">
+    <h1>Naturaleza de Andalucía</h1>
+    <p>Paisaje · Aves · Macro · Nocturna</p>
+  </div>
+  <p class="hero-pie">Puerto del Boyar · Sierra de Grazalema</p>
+  <a class="hero-bajar" href="#series" aria-label="Ver series"></a>
+</section>
+<section id="series" class="series"><a class="serie aparece" href="paisaje.html"><img src="puerto-boyar-1280.webp" alt="" loading="lazy" decoding="async"><span>Paisaje</span></a><a class="serie aparece" href="aves.html"><img src="fauna-favorita-abejarucoenrama-1280.webp" alt="" loading="lazy" decoding="async"><span>Aves</span></a><a class="serie aparece" href="macro.html"><img src="macro-favorita-empusapennata-1280.webp" alt="" loading="lazy" decoding="async"><span>Macro</span></a><a class="serie aparece" href="nocturna.html"><img src="maro-via-lactea-1280.webp" alt="" loading="lazy" decoding="async"><span>Nocturna</span></a><a class="serie aparece" href="viajes.html"><img src="urros-liencres-1280.webp" alt="" loading="lazy" decoding="async"><span>Viajes</span></a></section>
+<section class="cita aparece">
+  <p>Biólogo y fotógrafo. Más de veinte años recorriendo Andalucía con la cámara y la paciencia de quien sabe que la naturaleza no posa.</p>
+  <a class="enlace" href="sobre-mi.html">Sobre mí</a>
+</section>
+<section class="banda-libros aparece">
+  <div class="bl-img"><img src="micena-pina2026-1280.webp" alt="" loading="lazy"></div>
+  <div class="bl-txt">
+    <p class="antetitulo">Serie de libros</p>
+    <h2>Fotografía macro de naturaleza</h2>
+    <p>Tres volúmenes para aprender macro de campo con método, del equipo al revelado.</p>
+    <a class="enlace" href="libros.html">Ver los libros</a>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+<script>
+const H=[["puerto-boyar","Puerto del Boyar · Sierra de Grazalema","50% 50%"],["luna-guadalmar","Luna llena · Guadalmar, Málaga","60% 50%"],["fauna-favorita-abejarucoenrama","Abejarucos","45% 40%"],["ronda-puente-nuevo","El Tajo · Ronda","60% 50%"],["macro-favorita-calopteryxazul","Caballito del diablo","45% 50%"],["arrecife-sirenas","Arrecife de las Sirenas · Cabo de Gata","55% 50%"],["torcal-mar-de-nubes","Mar de nubes · Torcal de Antequera","45% 55%"]],V=[["maro-via-lactea","Vía Láctea · Costa de Maro","50% 50%"],["carretera-sierra-nevada","Sierra Nevada","50% 50%"],["guadalmar-luna-llena","Salida de la luna · Guadalmar","50% 50%"],["macro-favorita-empusapennata","Empusa pennata","50% 50%"],["fauna-finalista-tarabillacomun","Tarabilla común","50% 50%"]];
+const capas=[...document.querySelectorAll('.hero-capa')],pie=document.querySelector('.hero-pie');
+let L=innerHeight>innerWidth*1.1?V:H,i=0,a=0;
+function poner(k){const [n,t,p]=L[k];const c=capas[1-a];const img=new Image();
+  img.onload=()=>{c.style.backgroundImage=`url(${img.src})`;c.style.backgroundPosition=p;c.classList.add('activa');capas[a].classList.remove('activa');a=1-a;pie.textContent=t;};
+  img.src=`${n}-${innerWidth>1400||devicePixelRatio>1.5?2560:1280}.webp`;}
+if(L===V)poner(0);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{i=(i+1)%L.length;poner(i)},7000);
+</script>
+</body>
+</html>
