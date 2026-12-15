@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller de fotografía macro de naturaleza en Priego de Córdoba · AJ Ortiz Fotografía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza en tonos claros, con fondo distinto por serie y una foto a pantalla completa de entrada: macro, aves, paisaje, nocturna, viajes y fotos de autor. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="Un fin de semana con AfoPriego: el sábado en sala y el domingo en el campo, que es donde se aprende el macro.">
+<meta property="og:title" content="Taller de fotografía macro de naturaleza en Priego de Córdoba · AJ Ortiz Fotografía">
+<meta property="og:description" content="Un fin de semana con AfoPriego: el sábado en sala y el domingo en el campo, que es donde se aprende el macro.">
+<meta property="og:image" content="orq-anacamptis-papilionacea-1280.webp">
+<meta name="theme-color" content="#f5f1ea">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="tema-claro">
+<header class="cab">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img class="firma-clara" src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"><img class="firma-oscura" src="firma-oscura.png" alt="" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="sobre-mi.html">Sobre mí</a><a href="talleres.html">Talleres</a><a href="blog.html" aria-current="page">Blog</a><a href="libros.html">Libros</a><a href="#contacto">Contacto</a><a class="nav-ig" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank" aria-label="Instagram @ajortizfoto">@ajortizfoto</a></nav>
+</header>
+
+<main class="pagina">
+<article class="post">
+  <header class="titulo-pag"><p class="antetitulo"><a href="blog.html">Blog</a> · Noviembre 2026</p><h1>Taller de fotografía macro de naturaleza en Priego de Córdoba</h1></header>
+  <figure class="ancha aparece"><img src="orq-anacamptis-papilionacea-1280.webp" srcset="orq-anacamptis-papilionacea-1280.webp 1280w, orq-anacamptis-papilionacea-2560.webp 2560w" sizes="(min-width:1200px) 1100px, 100vw" alt="" loading="lazy" decoding="async"></figure>
+  <div class="post-txt"><p>El 7 y el 8 de noviembre impartí en Priego de Córdoba el taller «Fotografía macro de naturaleza», organizado por AfoPriego en el Edificio Palenque.</p>
+<p>El sábado fue la parte de sala: equipo, luz, enfoque y composición, siempre con ejemplos de fotos hechas en el campo. El domingo salimos a practicar, porque las técnicas de campo se entienden de verdad agachado junto al sujeto y no delante de una pantalla.</p>
+<p>Cada asistente se llevó la presentación completa en PDF y el material de apoyo, para poder repasarlo en la siguiente salida.</p>
+<p>Gracias a todos los que vinisteis y a AfoPriego por la organización. Si tu asociación quiere un taller parecido, <a href="talleres.html">aquí tienes los detalles</a>.</p>
+  <p class="botones"><a class="boton" href="talleres.html">Ver talleres</a><a class="enlace" href="blog.html">Volver al blog</a></p></div>
+</article>
+</main>
+<section id="contacto" class="contacto">
+  <p class="antetitulo">Contacto</p>
+  <h2>¿Hablamos?</h2>
+  <p>Talleres, charlas, colaboraciones o copias de una fotografía. Escríbeme y te contesto.</p>
+  <p class="botones"><a class="boton" href="https://ig.me/m/ajortizfoto" rel="noopener" target="_blank">Escríbeme por Instagram</a><a class="enlace" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Sígueme en @ajortizfoto</a><a class="enlace" href="mailto:ajortizfotografia1980@gmail.com">ajortizfotografia1980@gmail.com</a></p>
+</section>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma firma-clara"><img src="firma-oscura.png" alt="" width="900" height="201" class="pie-firma firma-oscura">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram @ajortizfoto</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+</body></html>

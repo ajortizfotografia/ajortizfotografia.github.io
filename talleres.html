@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talleres y charlas · AJ Ortiz Fotografía</title>
+<meta name="claude:search" content="Portfolio web de fotografía de naturaleza en tonos claros, con fondo distinto por serie y una foto a pantalla completa de entrada: macro, aves, paisaje, nocturna, viajes y fotos de autor. Incluye una serie de libros de fotografía macro con enlaces a Amazon y una página de autor. Parecido a la web de un fotógrafo profesional.">
+<meta name="description" content="Talleres de fotografía macro, paisaje y micología de Antonio Ortiz, biólogo y fotógrafo de naturaleza en Málaga.">
+<meta property="og:title" content="Talleres y charlas · AJ Ortiz Fotografía">
+<meta property="og:description" content="Talleres de fotografía macro, paisaje y micología de Antonio Ortiz, biólogo y fotógrafo de naturaleza en Málaga.">
+<meta property="og:image" content="calopteryx-cazorla-dorada-1280.webp">
+<meta name="theme-color" content="#f5f1ea">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="tema-claro">
+<header class="cab">
+  <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img class="firma-clara" src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"><img class="firma-oscura" src="firma-oscura.png" alt="" width="900" height="201"></a>
+  <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+  <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="sobre-mi.html">Sobre mí</a><a href="talleres.html" aria-current="page">Talleres</a><a href="blog.html">Blog</a><a href="libros.html">Libros</a><a href="#contacto">Contacto</a><a class="nav-ig" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank" aria-label="Instagram @ajortizfoto">@ajortizfoto</a></nav>
+</header>
+
+<main class="pagina">
+<header class="titulo-pag"><p class="antetitulo">Formación</p><h1>Talleres y charlas</h1>
+<p>Enseño a fotografiar la naturaleza con método: entender al sujeto, trabajar con la luz natural y respetar el hábitat. Lo que aprendí como biólogo y en veinte años de campo, contado para que se pueda aplicar a la salida siguiente.</p></header>
+<figure class="ancha aparece"><img src="calopteryx-cazorla-dorada-1280.webp" srcset="calopteryx-cazorla-dorada-1280.webp 1280w, calopteryx-cazorla-dorada-2560.webp 2560w" sizes="(min-width:1200px) 1100px, 100vw" alt="Caballito del diablo posado al amanecer" loading="lazy"></figure>
+<section class="bloques aparece">
+  <article><h2>Macro de naturaleza</h2><p>Insectos, arañas, orquídeas y hongos en su sitio. Equipo justo, luz natural y técnica de campo, con una parte en sala y una salida para practicarlo.</p></article>
+  <article><h2>Paisaje</h2><p>Leer la luz, elegir el momento y componer con intención, del amanecer al cielo nocturno.</p></article>
+  <article><h2>Fotografía micológica</h2><p>Cómo encontrar, iluminar y componer setas sin tocar ni alterar su entorno.</p></article>
+</section>
+<section class="trayectoria aparece">
+  <h2>Talleres impartidos</h2>
+  <ul>
+    <li><span>2026</span><div><strong>Fotografía macro de naturaleza</strong>AfoPriego, Priego de Córdoba. Sesión en sala y salida de campo. <a href="blog-taller-macro-priego.html">Leer la crónica</a></div></li>
+    <li><span>2019–2021</span><div><strong>Paisaje y fotografía micológica</strong>AfoPriego, Priego de Córdoba.</div></li>
+    <li><span>2017</span><div><strong>Fotografía macro</strong>AFONAMA, Málaga.</div></li>
+  </ul>
+</section>
+<section class="cita aparece">
+  <p>Preparo talleres y charlas a medida para asociaciones fotográficas, entidades de naturaleza y congresos.</p>
+  <a class="enlace" href="#contacto">Escríbeme</a>
+</section>
+</main>
+<section id="contacto" class="contacto">
+  <p class="antetitulo">Contacto</p>
+  <h2>¿Hablamos?</h2>
+  <p>Talleres, charlas, colaboraciones o copias de una fotografía. Escríbeme y te contesto.</p>
+  <p class="botones"><a class="boton" href="https://ig.me/m/ajortizfoto" rel="noopener" target="_blank">Escríbeme por Instagram</a><a class="enlace" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Sígueme en @ajortizfoto</a><a class="enlace" href="mailto:ajortizfotografia1980@gmail.com">ajortizfotografia1980@gmail.com</a></p>
+</section>
+<footer class="pie">
+  <img src="firma.png" alt="" width="900" height="201" class="pie-firma firma-clara"><img src="firma-oscura.png" alt="" width="900" height="201" class="pie-firma firma-oscura">
+  <p>Fotografía de naturaleza · Málaga, Andalucía</p>
+  <p><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">Instagram @ajortizfoto</a></p>
+  <p class="legal">© <span class="anio"></span> Antonio J. Ortiz. Todas las fotografías tienen derechos de autor. No se permite su uso sin autorización.</p>
+</footer>
+<script>
+document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
+const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+</script>
+</body></html>

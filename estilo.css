@@ -208,3 +208,25 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 /* Sobre mí destacado */
 .destacado{font-family:"Lora",serif;font-style:italic;font-size:1.08rem;line-height:1.7;color:var(--crema);border-left:2px solid var(--salvia);padding-left:18px;margin-bottom:1.6em}
 .contacto a[href^="mailto"]{text-transform:none;letter-spacing:.04em}
+
+/* Talleres, blog */
+.ancha{max-width:1100px;margin:0 auto clamp(50px,7vw,90px);padding:0 24px}
+.ancha img{width:100%}
+.ancha figcaption{margin-top:10px;text-align:center;font-size:.78rem;color:var(--tenue)}
+.bloques{max-width:1100px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px)}
+.bloques h2{font-size:1.6rem;margin-bottom:.5em}
+.entradas{max-width:1100px;margin:0 auto;padding:0 24px;display:grid;gap:clamp(50px,7vw,90px)}
+.entrada{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.entrada-img img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:opacity .3s}
+.entrada:hover .entrada-img img{opacity:.88}
+.entrada h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-bottom:.5em}
+.entrada .enlace{margin-top:1.4em}
+.post .titulo-pag h1{font-size:clamp(2rem,4.4vw,3.4rem)}
+.post-txt{max-width:720px;margin:0 auto;padding:0 24px}
+.post-txt p{margin-bottom:1.2em;line-height:1.85}
+.post-txt a:not(.boton):not(.enlace){color:var(--crema);border-bottom:1px solid var(--salvia)}
+.post-txt .ancha{padding:0;margin:40px 0}
+.post-txt .botones{margin-top:2em}
+.titulo-pag .antetitulo a{color:inherit}
+@media (max-width:800px){.bloques{grid-template-columns:1fr}.entrada{grid-template-columns:1fr}}
+.tras-galeria{max-width:720px;margin:clamp(70px,9vw,110px) auto 0;padding:0 24px;text-align:center}.tras-galeria p{color:var(--texto)}.tras-galeria .botones{justify-content:center;margin-top:1.4em}
