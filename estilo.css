@@ -230,3 +230,10 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .titulo-pag .antetitulo a{color:inherit}
 @media (max-width:800px){.bloques{grid-template-columns:1fr}.entrada{grid-template-columns:1fr}}
 .tras-galeria{max-width:720px;margin:clamp(70px,9vw,110px) auto 0;padding:0 24px;text-align:center}.tras-galeria p{color:var(--texto)}.tras-galeria .botones{justify-content:center;margin-top:1.4em}
+
+.talleres-tipos{max-width:1200px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,44px)}
+.talleres-tipos img{width:100%;aspect-ratio:4/5;object-fit:cover;margin-bottom:22px}
+.talleres-tipos h2{font-size:1.6rem;margin-bottom:.45em}
+.talleres-tipos p{line-height:1.75}
+.talleres-tipos+.trayectoria{margin-top:clamp(90px,11vw,140px)}
+@media (max-width:800px){.talleres-tipos{grid-template-columns:1fr}.talleres-tipos img{aspect-ratio:3/2}}
