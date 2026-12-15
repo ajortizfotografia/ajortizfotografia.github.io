@@ -290,3 +290,12 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .demanda .botones{justify-content:center}
 .demanda a[href^="mailto"]{text-transform:uppercase}
 @media (max-width:800px){.demanda-formatos,.demanda-datos{grid-template-columns:1fr}}
+
+/* Portada limpia */
+.hero::after{background:linear-gradient(to top,rgba(0,0,0,.32) 0%,rgba(0,0,0,0) 22%)}
+.hero-linea{position:absolute;z-index:2;left:clamp(20px,4vw,56px);bottom:28px;font-family:"Poppins",sans-serif;font-style:normal;font-weight:300;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:#f2ede4;opacity:.72;margin:0}
+.cab.en-foto{background:linear-gradient(to bottom,rgba(0,0,0,.28),rgba(0,0,0,0))}
+.cab.en-foto .nav a{opacity:.62}
+.cab.en-foto .nav a:hover{opacity:1}
+.cab.en-foto .cab-rapido a{opacity:.7;border-bottom-color:transparent}
+@media (max-width:700px){.hero-pie{display:none}.hero-linea{bottom:22px;font-size:.62rem;letter-spacing:.16em;right:20px;line-height:1.7}}
