@@ -190,3 +190,21 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .trayectoria a{color:var(--crema);border-bottom:1px solid var(--salvia)}
 @media (max-width:600px){.trayectoria li{grid-template-columns:1fr;gap:6px}}
 .revista{margin:0 auto 50px;max-width:760px}.revista img{width:100%;border-radius:2px}.revista figcaption{margin-top:12px;text-align:center;font-size:.78rem;color:var(--tenue)}
+
+/* Identidad en portada */
+.hero-quien{font-size:.74rem!important;letter-spacing:.3em!important;margin:0 0 .9em!important}
+.hero-texto h1{margin:0}
+.hero-lema{font-family:"Lora",serif;font-style:italic;text-transform:none!important;letter-spacing:0!important;font-size:clamp(1.05rem,1.9vw,1.4rem)!important;opacity:.95!important;margin-top:.5em!important;max-width:34em}
+.hero-texto{text-shadow:0 1px 18px rgba(0,0,0,.45)}
+/* Instagram en la cabecera */
+.nav .nav-ig{text-transform:none;letter-spacing:.06em}
+/* Contacto */
+.contacto{max-width:760px;margin:clamp(90px,12vw,150px) auto 0;padding:0 24px;text-align:center}
+.contacto h2{font-size:clamp(1.9rem,3.6vw,2.8rem);margin:.2em 0 .5em}
+.contacto .botones{justify-content:center}
+.inicio .contacto{padding-top:clamp(90px,12vw,150px);margin-top:0}
+/* Libros */
+.libro-desc{margin:-.2em 0 1.6em;max-width:34em;line-height:1.7}
+/* Sobre mí destacado */
+.destacado{font-family:"Lora",serif;font-style:italic;font-size:1.08rem;line-height:1.7;color:var(--crema);border-left:2px solid var(--salvia);padding-left:18px;margin-bottom:1.6em}
+.contacto a[href^="mailto"]{text-transform:none;letter-spacing:.04em}
