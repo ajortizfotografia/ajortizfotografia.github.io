@@ -262,3 +262,31 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .post-galeria img{width:100%;box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .pie-galeria{text-align:center;font-size:.8rem;color:var(--tenue);font-style:italic;margin-top:10px}
 @media (max-width:700px){.post-par,.post-galeria{grid-template-columns:1fr}}
+
+/* Pasada crítica */
+.cab{transition:transform .35s ease,background .4s,padding .3s}
+.cab.oculta{transform:translateY(-100%)}
+.cab:not(.en-foto),.tema-claro .cab:not(.en-foto){background:var(--negro);box-shadow:0 1px 0 var(--linea);padding-top:14px;padding-bottom:14px}
+.cab-rapido{display:none}
+@media (max-width:700px){
+  .logo img{width:118px}
+  .cab-rapido{display:flex;gap:14px;margin-left:auto;margin-right:14px}
+  .cab-rapido a{font-size:.68rem;font-weight:500;letter-spacing:.04em;color:var(--crema);border-bottom:1px solid var(--salvia);padding-bottom:2px;white-space:nowrap}
+  .cab.en-foto .cab-rapido a{color:#f2ede4;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+  .menu-abierto .cab-rapido{visibility:hidden}
+}
+.sobre-txt .botones{margin:0 0 1.8em}
+.sobre-txt a:not(.boton):not(.enlace),.destacado a{color:var(--crema);border-bottom:1px solid var(--salvia)}
+.bl-portadas{gap:clamp(10px,1.6vw,22px);align-items:center}
+.bl-portadas img,.bl-portadas img:nth-child(1),.bl-portadas img:nth-child(2),.bl-portadas img:nth-child(3){width:30%;transform:none}
+.libro-datos{font-size:.8rem;color:var(--tenue);margin:-.6em 0 1.8em;letter-spacing:.02em}
+.demanda{max-width:1100px;margin:clamp(90px,11vw,140px) auto 0;padding:clamp(40px,6vw,70px) clamp(24px,5vw,70px);background:var(--negro2);text-align:center}
+.demanda h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:.5em}
+.demanda-intro{max-width:640px;margin:0 auto 2.4em}
+.demanda-formatos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);text-align:left;margin-bottom:2.2em}
+.demanda-formatos h3{font-family:"Lora",serif;font-style:italic;font-weight:400;font-size:1.3rem;color:var(--crema);margin-bottom:.4em}
+.demanda-datos{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px;text-align:left;border-top:1px solid var(--linea);padding-top:1.8em;margin-bottom:2em}
+.demanda-datos strong{display:block;font-size:.7rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--salvia);margin-bottom:.2em}
+.demanda .botones{justify-content:center}
+.demanda a[href^="mailto"]{text-transform:uppercase}
+@media (max-width:800px){.demanda-formatos,.demanda-datos{grid-template-columns:1fr}}

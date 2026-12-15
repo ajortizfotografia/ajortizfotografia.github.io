@@ -12,11 +12,12 @@
 <meta name="theme-color" content="#f5f1ea">
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=202612151925">
+<link rel="stylesheet" href="estilo.css?v=202612151943">
 </head>
 <body class="tema-claro">
 <header class="cab">
   <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img class="firma-clara" src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"><img class="firma-oscura" src="firma-oscura.png" alt="" width="900" height="201"></a>
+  <div class="cab-rapido"><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">@ajortizfoto</a><a href="#contacto">Contacto</a></div>
   <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
   <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="sobre-mi.html">Sobre mí</a><a href="talleres.html">Talleres</a><a href="blog.html">Blog</a><a href="libros.html" aria-current="page">Libros</a><a href="#contacto">Contacto</a><a class="nav-ig" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank" aria-label="Instagram @ajortizfoto">@ajortizfoto</a></nav>
 </header>
@@ -28,16 +29,19 @@
   <div class="libro-img"><a href="https://www.amazon.es/dp/B0HSXS8NCR" rel="noopener" target="_blank"><img src="libro-vol1-1280.webp" alt="Portada de Fotografía macro de naturaleza, volumen 1: Fundamentos y equipo" loading="lazy" decoding="async"></a></div>
   <div class="libro-txt"><p class="antetitulo">Volumen 1</p><h2>Fundamentos y equipo</h2>
   <p class="libro-desc">Qué equipo hace falta de verdad para empezar en macro de campo y cómo elegirlo sin gastar de más. Para quien empieza o quiere ordenar lo que ya tiene antes de comprar nada.</p>
+  <p class="libro-datos">Tapa blanda · 68 páginas · 21,6 × 27,9 cm · Primera edición, 2026 · También en ebook Kindle</p>
   <p class="botones"><a class="boton" href="https://www.amazon.es/dp/B0HSXS8NCR" rel="noopener" target="_blank">Tapa blanda en Amazon</a><a class="enlace" href="https://www.amazon.es/dp/B0HSSC2HGS" rel="noopener" target="_blank">Ebook Kindle</a></p></div>
 </article><article class="libro aparece">
   <div class="libro-img"><a href="https://www.amazon.es/dp/B0HSXQXPTZ" rel="noopener" target="_blank"><img src="libro-vol2-1280.webp" alt="Portada de Fotografía macro de naturaleza, volumen 2: Luz y técnica de campo" loading="lazy" decoding="async"></a></div>
   <div class="libro-txt"><p class="antetitulo">Volumen 2</p><h2>Luz y técnica de campo</h2>
   <p class="libro-desc">Cómo trabajar con luz natural y resolver la técnica sobre el terreno, con el método de un biólogo: conocer al sujeto antes de disparar. Para quien ya tiene equipo y quiere fotos más limpias y nítidas.</p>
+  <p class="libro-datos">Tapa blanda · 78 páginas · 21,6 × 27,9 cm · Primera edición, 2026 · También en ebook Kindle</p>
   <p class="botones"><a class="boton" href="https://www.amazon.es/dp/B0HSXQXPTZ" rel="noopener" target="_blank">Tapa blanda en Amazon</a><a class="enlace" href="https://www.amazon.es/dp/B0HSSMYWTL" rel="noopener" target="_blank">Ebook Kindle</a></p></div>
 </article><article class="libro aparece">
   <div class="libro-img"><a href="https://www.amazon.es/dp/B0HTDM31PP" rel="noopener" target="_blank"><img src="libro-vol3-1280.webp" alt="Portada de Fotografía macro de naturaleza, volumen 3: Composición, exposición y revelado" loading="lazy" decoding="async"></a></div>
   <div class="libro-txt"><p class="antetitulo">Volumen 3</p><h2>Composición, exposición y revelado</h2>
   <p class="libro-desc">Cómo componer, exponer y revelar para que la foto cuente algo y no se quede en un buen registro. Para quien domina la técnica y quiere dar el salto a imágenes con intención.</p>
+  <p class="libro-datos">Tapa blanda · 82 páginas · 21,6 × 27,9 cm · Primera edición, 2026 · También en ebook Kindle</p>
   <p class="botones"><a class="boton" href="https://www.amazon.es/dp/B0HTDM31PP" rel="noopener" target="_blank">Tapa blanda en Amazon</a><a class="enlace" href="https://www.amazon.es/dp/B0H6QVV4MM" rel="noopener" target="_blank">Ebook Kindle</a></p></div>
 </article></section>
 <p class="nota">En Amazon puedes leer las primeras páginas de cada volumen antes de comprarlo.</p>
@@ -60,5 +64,6 @@ const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
 b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+const cb=document.querySelector('.cab');let y0=scrollY;addEventListener('scroll',()=>{const y=scrollY;cb.classList.toggle('oculta',y>y0&&y>160&&!document.body.classList.contains('menu-abierto'));y0=y},{passive:true});
 </script>
 </body></html>

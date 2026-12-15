@@ -12,11 +12,12 @@
 <meta name="theme-color" content="#f5f1ea">
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=202612151925">
+<link rel="stylesheet" href="estilo.css?v=202612151943">
 </head>
 <body class="inicio tema-claro">
 <header class="cab en-foto">
   <a class="logo" href="index.html" aria-label="AJ Ortiz Fotografía, inicio"><img class="firma-clara" src="firma.png" alt="AJ Ortiz Fotografía" width="900" height="201"><img class="firma-oscura" src="firma-oscura.png" alt="" width="900" height="201"></a>
+  <div class="cab-rapido"><a href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank">@ajortizfoto</a><a href="#contacto">Contacto</a></div>
   <button class="menu-btn" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
   <nav class="nav"><a href="portfolio.html">Portfolio</a><a href="sobre-mi.html">Sobre mí</a><a href="talleres.html">Talleres</a><a href="blog.html">Blog</a><a href="libros.html">Libros</a><a href="#contacto">Contacto</a><a class="nav-ig" href="https://www.instagram.com/ajortizfoto/" rel="noopener" target="_blank" aria-label="Instagram @ajortizfoto">@ajortizfoto</a></nav>
 </header>
@@ -29,7 +30,7 @@
     <h1>Antonio Ortiz</h1>
     <p class="hero-lema">Macro, aves y paisaje de Andalucía. Aprende a mirar la naturaleza.</p>
   </div>
-  <p class="hero-pie">Arlequín sobre abejera · <i>Zerynthia rumina</i></p>
+  <p class="hero-pie">Arlequín sobre abejera &nbsp;·&nbsp; <i>Zerynthia rumina</i></p>
   <a class="hero-bajar" href="#series" aria-label="Ver series"></a>
 </section>
 <section class="cita aparece">
@@ -65,6 +66,7 @@ const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
 b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
+const cb=document.querySelector('.cab');let y0=scrollY;addEventListener('scroll',()=>{const y=scrollY;cb.classList.toggle('oculta',y>y0&&y>160&&!document.body.classList.contains('menu-abierto'));y0=y},{passive:true});
 </script>
 <script>
 const cab=document.querySelector('.cab'),hero=document.querySelector('.hero');
