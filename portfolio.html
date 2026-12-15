@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#f5f1ea">
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css?v=202612152148">
+<link rel="stylesheet" href="estilo.css?v=202612152217">
 </head>
 <body class="tema-claro">
 <header class="cab">
@@ -41,7 +41,7 @@
 <script>
 document.querySelectorAll('.anio').forEach(e=>e.textContent=new Date().getFullYear());
 const b=document.querySelector('.menu-btn'),n=document.querySelector('.nav');
-b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});
+b&&b.addEventListener('click',()=>{const o=document.body.classList.toggle('menu-abierto');b.setAttribute('aria-expanded',o)});n&&n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-abierto');b&&b.setAttribute('aria-expanded',false)}));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.aparece').forEach(e=>io.observe(e));
 const cb=document.querySelector('.cab');let y0=scrollY;addEventListener('scroll',()=>{const y=scrollY;cb.classList.toggle('oculta',y>y0&&y>160&&!document.body.classList.contains('menu-abierto'));y0=y},{passive:true});
