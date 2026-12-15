@@ -299,3 +299,8 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .cab.en-foto .nav a:hover{opacity:1}
 .cab.en-foto .cab-rapido a{opacity:.7;border-bottom-color:transparent}
 @media (max-width:700px){.hero-pie{display:none}.hero-linea{bottom:22px;font-size:.62rem;letter-spacing:.16em;right:20px;line-height:1.7}}
+
+/* Arreglos móvil */
+@media (max-aspect-ratio:4/5){.hero-img{object-position:50% 100% !important}}
+@media (max-width:700px){.hero-linea{right:auto;max-width:40%}}
+@media (max-width:800px){.talleres-tipos img.entero{aspect-ratio:auto;height:auto;object-fit:contain}}
