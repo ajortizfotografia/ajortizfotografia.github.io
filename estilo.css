@@ -237,3 +237,28 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .talleres-tipos p{line-height:1.75}
 .talleres-tipos+.trayectoria{margin-top:clamp(90px,11vw,140px)}
 @media (max-width:800px){.talleres-tipos{grid-template-columns:1fr}.talleres-tipos img{aspect-ratio:3/2}}
+
+.libro-img{aspect-ratio:1978/2560}
+.bl-portadas{display:flex;justify-content:center;align-items:flex-end;padding:clamp(30px,5vw,70px) 20px}
+.bl-portadas img{width:31%;max-width:240px;aspect-ratio:1978/2560;object-fit:cover;box-shadow:0 18px 40px rgba(40,35,25,.28)}
+.bl-portadas img:nth-child(1){transform:rotate(-5deg) translateX(18%)}
+.bl-portadas img:nth-child(2){position:relative;z-index:2;transform:translateY(-14px)}
+.bl-portadas img:nth-child(3){transform:rotate(5deg) translateX(-18%)}
+/* Entradas largas */
+.post-txt{max-width:760px}
+.post-txt .entradilla{font-family:"Lora",serif;font-style:italic;font-size:1.25rem;line-height:1.7;color:var(--crema);margin-bottom:2em}
+.post-txt h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:2.2em 0 .7em}
+.post-txt figure{margin:2.6em 0}
+.post-txt figure img{width:100%}
+.post-txt figcaption{margin-top:10px;font-size:.82rem;color:var(--tenue);text-align:center;font-style:italic;font-family:"Lora",serif}
+.post-txt .sangrado{width:min(1100px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
+.post-txt ul.claves,.post-txt ol.pasos{margin:0 0 1.4em 1.2em}
+.post-txt ul.claves li,.post-txt ol.pasos li{margin-bottom:.9em;line-height:1.8}
+.post-txt li strong{color:var(--crema);font-weight:500}
+.post-par{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:2.6em 0;width:min(1100px,calc(100vw - 48px));margin-left:50%;transform:translateX(-50%)}
+.post-par figure{margin:0}
+.post-par img{width:100%;height:100%;object-fit:cover}
+.post-galeria{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;width:min(1100px,calc(100vw - 48px));margin:2.6em 0 0 50%;transform:translateX(-50%)}
+.post-galeria img{width:100%;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.pie-galeria{text-align:center;font-size:.8rem;color:var(--tenue);font-style:italic;margin-top:10px}
+@media (max-width:700px){.post-par,.post-galeria{grid-template-columns:1fr}}
