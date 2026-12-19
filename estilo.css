@@ -184,7 +184,7 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 .trayectoria{max-width:900px;margin:clamp(90px,12vw,150px) auto 0;padding:0 24px}
 .trayectoria h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:1.2em;text-align:center}
 .trayectoria ul{list-style:none;border-top:1px solid var(--linea)}
-.trayectoria li{display:grid;grid-template-columns:90px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--linea)}
+.trayectoria li{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--linea)}
 .trayectoria li span{font-size:.74rem;font-weight:500;letter-spacing:.2em;color:var(--salvia);padding-top:4px}
 .trayectoria strong{display:block;font-family:"Lora",serif;font-style:italic;font-weight:400;font-size:1.25rem;color:var(--crema);margin-bottom:.3em}
 .trayectoria a{color:var(--crema);border-bottom:1px solid var(--salvia)}
@@ -304,3 +304,6 @@ i,em{font-family:"Lora",Georgia,serif;font-style:italic}
 @media (max-aspect-ratio:4/5){.hero-img{object-position:50% 100% !important}}
 @media (max-width:700px){.hero-linea{right:auto;max-width:40%}}
 @media (max-width:800px){.talleres-tipos img.entero{aspect-ratio:auto;height:auto;object-fit:contain}}
+
+/* Credenciales portada */
+.cita .credenciales{font-family:"Poppins",sans-serif;font-style:normal;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin:1.4em auto 1.6em;max-width:none;line-height:1.8}
